@@ -1,0 +1,20 @@
+{
+  "name": "adiyogi_weather",
+  "package": "adiyogi-weather",
+  "version": "1.0.0",
+  "title": "مكتبة adiyogi_weather للغة APL",
+  "description": "مكتبة adiyogi_weather للغة APL. كلمات عربية للغة APL تلف حزمة adiyogi_weather.",
+  "entry": "adiyogi_weather_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adiyogi-weather"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adiyogi_weather"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adiyogi_weather"
+}
